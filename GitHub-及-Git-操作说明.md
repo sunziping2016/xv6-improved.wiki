@@ -31,6 +31,8 @@
 # 3 阶段性提交
 首先这里的阶段性提交不是指一个`git commit`，而是一个feature的完成，相对而言会包含多个commit。一次阶段性提交包含以下几步：
 
-1. 同步我的更改以处理可能的冲突，若按照上面的操作就是`git pull sunziping2016`。如果存在困难，可忽略这步。
+1. 同步我的更改以处理可能的冲突。若按照上面的操作就是`git pull sunziping2016`。如果存在困难，可忽略这步。
 2. `git push`将更改提交到自己的 GitHub 主页。这步不可省略。
 3. 向我发起 Pull request。请在你自己的 GitHub 主页，点击 Pull request。同样，如果存在困难，可以联系我代为合并。![github3](https://cdn.pbrd.co/images/fYljS2T1V.png)
+
+请大家积极早些时间已经稳定下来的代码，这样可以减少潜在的冲突。
